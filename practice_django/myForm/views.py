@@ -17,6 +17,7 @@ def create_student(request):
             # student.courses.add(*courses)
 
             #model form er jonno
+            
             student = form.save()
             courses = form.cleaned_data.get('courses')
             student.courses.add(*courses)
