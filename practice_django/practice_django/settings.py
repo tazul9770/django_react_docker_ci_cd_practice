@@ -27,16 +27,11 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-<<<<<<< HEAD
     # "debug_toolbar",
     'widget_tweaks',
     'demo',
-    'myForm'
-=======
-    "debug_toolbar",
-    'demo',
+    'myForm',
     'users'
->>>>>>> authentication
 ]
 
 MIDDLEWARE = [

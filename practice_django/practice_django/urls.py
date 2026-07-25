@@ -5,10 +5,5 @@ from django.urls import path, include
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('demo/', include('demo.urls')),
-<<<<<<< HEAD
     path('myForm/', include('myForm.urls'))
 ] #+ debug_toolbar_urls()
-=======
-    path('users/', include('users.urls'))
-] + debug_toolbar_urls()
->>>>>>> authentication
