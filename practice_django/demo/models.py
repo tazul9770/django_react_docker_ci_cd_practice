@@ -36,6 +36,7 @@ class Students(models.Model):
     name = models.CharField(max_length=100)
     roll = models.IntegerField(unique=True)
     address = models.CharField(max_length=150)
+    image = models.ImageField(upload_to='image', blank=True, null=True)
 
     def __str__(self):
         return f"{self.name} ({self.roll})"

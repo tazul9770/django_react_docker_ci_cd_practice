@@ -2,11 +2,13 @@ from django.shortcuts import render, redirect
 from myForm.forms import StudentsForm
 from demo.models import Students
 from django.contrib import messages
+from django.contrib.auth.decorators import login_required
 
+@login_required
 def create_student(request):
     form = StudentsForm()
     if request.method == "POST":
-        form = StudentsForm(request.POST)
+        form = StudentsForm(request.POST, request.FILES)
         if form.is_valid():
             #Normal form er jonno
             # name = form.cleaned_data.get('name')
